@@ -1,0 +1,1 @@
+* All requests will be sent through respective channels except requests to establish and close sessions
