@@ -1,1 +1,1 @@
-* All requests will be sent through respective channels except requests to establish and close sessions
+* Okay, so `http.ListenAndServer()` already launches goroutines, so that's good
