@@ -19,9 +19,16 @@ Directory
 **/pwd**
 * Method: GET
 * Authentication: Basic Auth
-* Close connection
-* Query Parameters: [token: `string`]
+* Print working directory
+* Query Parameters: [Token: `string`]
 * Response: {Status: `int`, CWD: `string`]
+
+**/dir**
+* Method: GET
+* Authentication: Basic Auth
+* List files in current working directory of the session
+* Query Parameters: [Token: `string`]
+* Response: {Status: `int`, DirFiles: `[]string`]
 
 
 File
