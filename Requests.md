@@ -38,4 +38,4 @@ File
 * Authentication: Basic Auth
 * Download a specific file
 * Query Parameters: [Token: `string`, filename: `string`]
-* Response: {Status: `int`, DirFiles: `[]string`]
+* Response: {Status: `int`, DirFiles: `[]string`, Message: `string`]
