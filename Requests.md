@@ -30,6 +30,12 @@ Directory
 * Query Parameters: [Token: `string`]
 * Response: {Status: `int`, DirFiles: `[]string`]
 
+**/rmdir**
+* Method: POST
+* Authentication: Basic Auth
+* Remove a specific directory
+* Body Parameters(`json`): [Token: `string`, dirname: `string`]
+* Response: {Status: `int`]
 
 File
 ----
@@ -44,5 +50,5 @@ File
 * Method: POST
 * Authentication: Basic Auth
 * Remove a specific file
-* Body Parameters: [Token: `string`, filename: `string`]
+* Body Parameters(`json`): [Token: `string`, filename: `string`]
 * Response: {Status: `int`]
