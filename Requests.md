@@ -73,3 +73,10 @@ File
 * Remove a specific file
 * Body Parameters(`multipartform `): [Token: `string`, filename: `string`]
 * Response: {Status: `int`, Message: `string`]
+
+**/mvfiledir**
+* Method: POST
+* Authentication: Basic Auth
+* Moves a specific file or directory
+* Body Parameters(`multipartform `): [Token: `string`, origin: `string`, destination: `string`]
+* Response: {Status: `int`, Message: `string`]
