@@ -39,3 +39,10 @@ File
 * Download a specific file
 * Query Parameters: [Token: `string`, filename: `string`]
 * Response: {Status: `int`, DirFiles: `[]string`, Message: `string`]
+
+**/rmfile**
+* Method: POST
+* Authentication: Basic Auth
+* Remove a specific file
+* Body Parameters: [Token: `string`, filename: `string`]
+* Response: {Status: `int`]
