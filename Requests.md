@@ -30,6 +30,13 @@ Directory
 * Query Parameters: [Token: `string`]
 * Response: {Status: `int`, DirFiles: `[]string`]
 
+**/chdir**
+* Method: POST
+* Authentication: Basic Auth
+* Change to a specific directory
+* Body Parameters(`json`): [Token: `string`, dirname: `string`]
+* Response: {Status: `int`, CWD: `string`]
+
 **/rmdir**
 * Method: POST
 * Authentication: Basic Auth
