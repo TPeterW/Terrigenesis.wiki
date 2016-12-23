@@ -34,15 +34,22 @@ Directory
 * Method: POST
 * Authentication: Basic Auth
 * Change to a specific directory
-* Body Parameters(`json`): [Token: `string`, dirname: `string`]
+* Body Parameters(`multipartform`): [Token: `string`, dirname: `string`]
 * Response: {Status: `int`, CWD: `string`]
 
 **/rmdir**
 * Method: POST
 * Authentication: Basic Auth
 * Remove a specific directory
-* Body Parameters(`json`): [Token: `string`, dirname: `string`]
-* Response: {Status: `int`]
+* Body Parameters(`multipartform `): [Token: `string`, dirname: `string`]
+* Response: {Status: `int`, Message: `string`]
+
+**/mkdir**
+* Method: POST
+* Authentication: Basic Auth
+* Remove a specific directory
+* Body Parameters(`multipartform `): [Token: `string`, dirname: `string`]
+* Response: {Status: `int`, Message: `string`]
 
 File
 ----
@@ -57,5 +64,5 @@ File
 * Method: POST
 * Authentication: Basic Auth
 * Remove a specific file
-* Body Parameters(`json`): [Token: `string`, filename: `string`]
-* Response: {Status: `int`]
+* Body Parameters(`multipartform `): [Token: `string`, filename: `string`]
+* Response: {Status: `int`, Message: `string`]
