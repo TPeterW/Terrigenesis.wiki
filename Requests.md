@@ -60,6 +60,13 @@ File
 * Query Parameters: [Token: `string`, filename: `string`]
 * Response: {Status: `int`, DirFiles: `[]string`, Message: `string`]
 
+**/upfile**
+* Method: POST
+* Authentication: Basic Auth
+* Upload a specific file
+* Body Parameters(`multipartform `): [Token: `string`, file: `file`]
+* Response: {Status: `int`, Message: `string`]
+
 **/rmfile**
 * Method: POST
 * Authentication: Basic Auth
